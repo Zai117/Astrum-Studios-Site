@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Image icon on tab-->
+    <link rel="icon" type="image/png" href="../images/logo2 copy.png">
+    <title>Find Your Solution | Astrum Studios</title>
+
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Solution Page Stylesheet -->
+    <link rel="stylesheet" href="../css/navbar-footer.css">
+    <link rel="stylesheet" href="../css/back-to.css">
+    <link rel="stylesheet" href="../css/solution.css">
+
+</head>
+<body>
+
+<!--Navbar-->
+    <header class="header">
+
+        <nav class="navbar">
+            <button class="menu-toggle" aria-label="Toggle navigation menu"aria-expanded="false">
+                ☰
+            </button>
+            <a href="../html/index.html" aria-label="Astrum Studios Logo" class="logo">
+                <img src="../images/logo2%20copy.png" alt="Astrum Studios Logo">
+            </a>
+            <div class="nav-links"> <!--left side of navbar-->
+                <a href="../html/index.html">Home</a>
+                 <a href="../html/about.html">About Us</a>
+                <a href="../html/ai-copyright.html">AI &amp; Copyright</a>
+                <a href="../html/resources.html">Resources</a>
+                <a href="../html/solution.html">Protect Your Work</a>
+                <a href="index.html#contact">Contact Us</a>
+            </div>
+            <div class="nav-buttons"> <!--right side of navbar-->
+                <a href="../html/submit-your-work.html" class="nav-button">Submit Your Work</a>
+                <a href="../html/profile.html" class="nav-button">Sign Up</a>
+                <!--profile icon-->
+                <a href="../html/profile.html" class="profile-icon" aria-label="Profile">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <circle cx="12" cy="12" r="12"/>
+                        <circle cx="12" cy="8" r="4" fill="#FFFFFF"/>
+                        <path d="M5 20 Q5 12 12 12 Q19 12 19 20" fill="#FFFFFF"/>
+                    </svg>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+<!--Main Content-->
+    <main class="solution-page">
+
+        <!-- Section 1: Hero -->
+        <section class="solution-hero">
+            <div class="hero-content">
+                <p class="hero-label">Creator Support</p>
+                <h1>Find Your Solution.</h1>
+                <p class="hero-description">Your creativity deserves to be protected, recognized, and valued.<br>
+                    Discover practical solutions and resources to navigate the challenges of creating in an AI-driven
+                    world.</p>
+                <a href="#challenges" class="hero-btn">Explore Solutions &darr;</a>
+            </div>
+        </section>
+
+        <!-- Section 2: Challenge Selection -->
+        <section class="challenge-section" id="challenges">
+            <div class="challenge-heading">
+                <h2>What challenges are you facing?</h2>
+                <p>Explore practical solutions, helpful tools, and resources to protect and empower your creativity.</p>
+            </div>
+
+            <div class="challenge-grid">
+
+                <!-- Card 1: Intellectual Property -->
+                <article class="challenge-card">
+                    <div class="card-top">
+                        <img src="../images/icons/shield-check.svg" alt="Shield with a checkmark" class="challenge-icon">
+                        <span class="card-number">01</span>
+                    </div>
+                    <h3>Intellectual Property</h3>
+                    <p>Protect your rights and ownership.</p>
+                    <button type="button" class="explore-btn" data-category="intellectual-property"
+                        aria-label="Explore solutions for intellectual property" aria-controls="solutions"
+                        aria-expanded="false">
+                        Explore Solutions &rarr;
+                    </button>
+                </article>
+
+                <!-- Card 2: Creative Protection -->
+                <article class="challenge-card">
+                    <div class="card-top">
+                        <img src="../images/icons/fingerprint.svg" alt="Fingerprint symbol" class="challenge-icon">
+                        <span class="card-number">02</span>
+                    </div>
+                    <h3>Creative Protection</h3>
+                    <p>Safeguard your originality.</p>
+                    <button type="button" class="explore-btn" data-category="creative-protection"
+                        aria-label="Explore solutions for creative protection" aria-controls="solutions"
+                        aria-expanded="false">
+                        Explore Solutions &rarr;
+                    </button>
+                </article>
+
+                <!-- Card 3: Visibility & Support -->
+                <article class="challenge-card">
+                    <div class="card-top">
+                        <img src="../images/icons/community.svg" alt="Group of people" class="challenge-icon">
+                        <span class="card-number">03</span>
+                    </div>
+                    <h3>Visibility &amp; Support</h3>
+                    <p>Gain recognition and build connections.</p>
+                    <button type="button" class="explore-btn" data-category="visibility-support"
+                        aria-label="Explore solutions for visibility and support" aria-controls="solutions"
+                        aria-expanded="false">
+                        Explore Solutions &rarr;
+                    </button>
+                </article>
+
+                <!-- Card 4: Content Authenticity -->
+                <article class="challenge-card">
+                    <div class="card-top">
+                        <img src="../images/icons/scan-search.svg" alt="Magnifying glass within a scanning frame" class="challenge-icon">
+                        <span class="card-number">04</span>
+                    </div>
+                    <h3>Content Authenticity</h3>
+                    <p>Identify and support human-made work.</p>
+                    <button type="button" class="explore-btn" data-category="content-authenticity"
+                        aria-label="Explore solutions for content authenticity" aria-controls="solutions"
+                        aria-expanded="false">
+                        Explore Solutions &rarr;
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Section 3: Recommended Solutions -->
+        <section class="solutions-section" id="solutions" aria-labelledby="solution-title" hidden>
+            <div class="solutions-heading">
+                <p class="solutions-label">Your Next Steps</p>
+                <h2 id="solution-title" tabindex="-1"></h2>
+                <p id="solution-description"></p>
+            </div>
+
+            <div class="recommended-actions">
+                <h3>Recommended Actions</h3>
+
+                <!-- Accordion Content Generated by JavaScript -->
+                <div class="accordion-container" id="accordion-container"></div>
+            </div>
+
+            <a href="#challenges" class="back-to-challenges">&larr; Explore Other Challenges</a>
+        </section>
+
+    <!--Back to Top Button-->
+
+        <section class="btt-btn">
+            <a href="#home" class="back-to">Back to top</a> 
+        </section>
+
+    </main>
+
+ <!--Footer-->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand"> <!--Left side content filled with brand information-->
+                <a href="../html/index.html">
+                    <img src="../images/logo2%20copy.png" alt="Astrum Studios" class="footer-logo">
+                </a>
+                <p class="footer-tagline">Every creator deserves to shine.</p>
+                <p class="footer-description">
+                    A space for human creativity, original ideas,
+                    and meaningful connections.
+                </p>
+            </div>
+
+            <!--All important links on footer-->
+
+            <div class="footer-links"> 
+                <h3>Explore</h3>
+                <a href="../html/index.html">Home</a >
+                <a href="../html/creator-voices.html">Creator Voices</a>
+                <a href="index.html#creative-works">Explore Artworks</a >
+            </div>
+
+            <div class="footer-links">
+                <h3>Support</h3>
+                <a href="../html/ai-copyright.html">AI &amp; Copyright</a>
+                <a href="../html/solution.html">Find Your Solution</a>
+                <a href="../html/resources.html">Resources</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Astrum Studios.</p >
+            <p>✦ Made by humans, for humans.</p >
+        </div>
+    </footer>
+
+
+    <!-- Solution Page JavaScript -->
+    <script src="../js/solution.js"></script>
+
+    <!--Back To top Button-->
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

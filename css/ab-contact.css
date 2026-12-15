@@ -1,0 +1,358 @@
+
+/* Base text: a percentage font-size respects the user's browser setting; a unitless
+   line-height of 1.6 keeps lines readable at any size. */
+
+  :root {
+    --muted-blue: #91A1AE;
+    --dark-blue: #2C363F;
+    --burgundy: #62272D;
+    --red: #BB1100;
+    --cream: #F1EBD9;
+    --light-blue: #DCE0E9;
+  }
+
+  .contact-section {
+  font-family: "Outfit", sans-serif;
+  font-size: 100%;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #F1EBD9;
+}
+
+/* Main content: max-width in em stops lines from getting too long on big screens; auto left/right margins centre the block. */
+.contact-section .contact-content {
+  max-width: 45em;
+  margin: 0 auto;
+  padding: 2em 5%;
+  font-family: 'Outfit', sans-serif;
+}
+
+.contact-section h1 {
+  font-size: 2em;
+  color: #2C363F;
+  margin-bottom: 0.5em;
+}
+
+.contact-section h2 {
+  font-size: 1.4em;
+  color: #2C363F;
+  margin: 1.2em 0 0.4em 0;
+}
+
+.contact-section p {
+  margin-bottom: 1em;
+}
+
+/* Intro block: overflow hidden makes the container wrap around the floated image. */
+.contact-section .intro {
+  overflow: hidden;
+}
+
+/* Float lets the paragraphs flow beside the picture; max-width keeps it inside small screens; height:auto keeps the picture's proportions when it shrinks. */
+.contact-section .intro img {
+  float: right;
+  max-width: 45%;
+  height: auto;
+  margin: 0 0 1em 1.5em; /* space between image and text */
+}
+
+/* Values list: list-style and left padding re-add bullets that the reset removed. */
+.contact-section .values {
+  list-style-type: disc;
+  padding-left: 1.5em;
+}
+
+.contact-section .values li {
+  margin-bottom: 0.5em;
+}
+
+/* Studio details box: border and background set it apart from the form below. */
+.contact-section .details {
+  background-color: #ffffff;
+  border: 2px solid #91A1AE;
+  border-radius: 0.5em;
+  padding: 0.5em 1em;
+  margin: 1em 0;
+}
+
+/* Form fields: each field is its own block so the label sits above the input. */
+.contact-section .field {
+  margin-bottom: 1em;
+}
+
+.contact-section label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.3em;
+}
+
+/* width:100% and box-sizing:border-box make inputs fill the column without overflowing once padding and border are added. */
+.contact-section input,
+.contact-section textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.5em;
+  font-family: inherit;
+  font-size: 1em;
+  border: 2px solid #91A1AE;
+  border-radius: 0.5em;
+}
+
+/* Strong focus outline so keyboard users can see where they are. */
+.contact-section input:focus,
+.contact-section textarea:focus {
+  outline: none;
+  border-color: #2C363F;
+}
+
+/* Classes added by main.js for real-time validation feedback. */
+.contact-section input.invalid,
+.contact-section textarea.invalid {
+  border-color: #b00020;
+}
+
+.contact-section input.valid,
+.contact-section textarea.valid {
+  border-color: #2f7d32;
+}
+
+/* Error text stays small and red; min-height reserves a line so the form does not jump
+   when a message appears. */
+.contact-section .error {
+  color: #b00020;
+  font-size: 0.9em;
+  min-height: 1.2em;
+  margin: 0.3em 0 0 0;
+}
+
+.contact-section .counter {
+  font-size: 0.85em;
+  color: #555555;
+  text-align: right;
+  margin: 0.2em 0 0 0;
+}
+
+/* Buttons share one rule so they look consistent (less redundant CSS). */
+.contact-section .submit-button {
+  background-color: #2C363F;
+  color: #ffffff;
+  border: none;
+  border-radius: 1.5em;
+  font-family: 'Outfit', Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  padding: 0.7em 1.5em;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.contact-section .submit-button:hover,
+.contact-section .submit-button:focus {
+  background-color: #62272D;
+}
+
+
+/* Modal overlay: fixed and full-screen with a translucent background dims the page; flex centres the box; z-index keeps it above everything else. */
+.contact-section .modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.contact-section .modal-overlay.open {
+  display: flex;
+}
+
+.contact-section .modal-box {
+  background-color: #ffffff;
+  border-radius: 1em;
+  padding: 1.5em;
+  max-width: 24em;
+  width: 90%;
+  text-align: center;
+}
+
+/*About Section*/
+
+:root {
+    --muted-blue: #91A1AE;
+    --dark-blue: #2C363F;
+    --burgundy: #62272D;
+    --red: #BB1100;
+    --cream: #F1EBD9;
+}
+
+.about .about-content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 55em;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 75px);
+  font-family: "Outfit", sans-serif;
+  font-size: 100%;
+  line-height: 1.6;
+  color: #222222;
+  background-color: transparent;
+}
+
+
+/* Main content: max-width in em stops lines from getting too long on big screens; auto left/right margins centre the block. */
+
+.about {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  background-color: var(--cream);
+  border-bottom: 1px solid var(--burgundy);
+}
+
+
+.about h1 {
+  font-size: 2em;
+  color: #2C363F;
+  margin-bottom: 0.5em;
+}
+
+.about h2 {
+  font-size: 1.4em;
+  color: #2C363F;
+  margin: 1.2em 0 0.4em 0;
+}
+
+.about p {
+  margin-bottom: 1em;
+}
+
+/* Intro block: overflow hidden makes the container wrap around the floated image. */
+.about .intro {
+  overflow: hidden;
+}
+
+/* Float lets the paragraphs flow beside the picture; max-width keeps it inside small screens; height:auto keeps the picture's proportions when it shrinks. */
+.about .intro img {
+  float: right;
+  max-width: 45%;
+  height: auto;
+  margin: 0 0 1em 1.5em; /* space between image and text */
+}
+
+/*Film Section Styling*/
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.film body{
+    font-family: 'Outfit', sans-serif;
+    margin: 10px;
+    background-color: var(--light-blue);
+}
+
+.film .video-content {
+  padding-right: 32px;
+}
+/*Text inside the box*/
+.media-content {
+  color: var(--burgundy);
+  padding: 32px;
+  font-family: 'Outfit', sans-serif;
+}
+
+.media-content h1 {
+  color: var(--dark-blue);
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+  margin-bottom: 20px;
+}
+
+.media-content h2 {
+  line-height: 1.6;
+  margin-top: 24px;
+  font-size: 1.45rem;
+}
+
+.media-content p {
+  color: var(--dark-blue);
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+
+.media-content ul {
+  margin-top: 12px;
+  list-style: none;
+}
+.media-content ul li {
+  color: var(--dark-blue);
+  font-size: 1.02rem;
+  line-height: 2;
+}
+
+/*Video Film Styling*/
+.video-content {
+  flex: 1080px;
+  margin: 40px; /* currently 80px */
+}
+
+.video-content video {
+  width: 100%;
+  max-width: 100%;
+}
+
+
+video{
+    max-width: 1080px;
+}
+
+.film {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  margin: 40px;
+  padding: 24px 48px;
+  background: white;
+  border: 1px solid var(--burgundy);
+  border-radius: 24px;
+}
+
+.video-content {
+  min-width: 0;
+  margin: 0;
+  padding-bottom: 24px;
+}
+
+/*Styling for tablet*/
+@media (max-width: 1024px) {
+
+  .film .video-content {
+    max-width: 100%;
+    box-sizing: border-box;
+    padding-right: 0;
+    margin-inline: auto;
+  }
+
+  .film .video-content video {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/*Styling for Iphone*/
+@media (max-width: 600px) {
+  .film {
+    grid-template-columns: 1fr;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+  }
+}
+
+

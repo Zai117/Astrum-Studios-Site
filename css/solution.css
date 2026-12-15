@@ -1,0 +1,536 @@
+/* Reset Default Body Spacing */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Brand Colors and Base Styles */
+.solution-page {
+    --solution-cream: #F1EBD9;
+    --solution-blue-grey: #91A1AE;
+    --solution-burgundy: #62272D;
+    --solution-dark: #2C363F;
+    --solution-red: #BB1100;
+    --solution-blue-light: #D3D9DF;
+    --solution-blue-lighter: #DEE3E7;
+    --solution-blue-medium: #BDC7CE;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--solution-dark);
+    background-color: var(--solution-cream);
+    width: 100%;
+}
+
+.solution-page,
+.solution-page * {
+    box-sizing: border-box;
+}
+
+.solution-page h1,
+.solution-page h2,
+.solution-page h3,
+.solution-page p {
+    margin: 0;
+}
+
+.solution-page button,
+.solution-page a {
+    font-family: inherit;
+}
+
+.solution-page button {
+    cursor: pointer;
+}
+
+.solution-page [hidden] {
+    display: none !important;
+}
+
+.solution-page a:focus-visible,
+.solution-page button:focus-visible {
+    outline: 3px solid var(--solution-burgundy);
+    outline-offset: 5px;
+}
+
+
+/* Section 1: Hero */
+.solution-page .solution-hero {
+    padding: 100px 6% 90px;
+    text-align: center;
+}
+
+.solution-page .hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.solution-page .hero-label {
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--solution-burgundy);
+    margin-bottom: 16px;
+}
+
+.solution-page .solution-hero h1 {
+    font-size: clamp(42px, 6vw, 80px);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--solution-burgundy);
+    margin-bottom: 24px;
+}
+
+.solution-page .hero-description {
+    max-width: 680px;
+    margin: 0 auto 32px;
+    font-size: 20px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.solution-page .hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 14px 30px;
+    background-color: var(--solution-burgundy);
+    color: var(--solution-cream);
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.solution-page .hero-btn:hover {
+    background-color: var(--solution-dark);
+    transform: translateY(-3px);
+}
+
+
+/* Section 2: Challenge Selection */
+.solution-page .challenge-section {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 60px 6% 90px;
+    scroll-margin-top: 100px;
+}
+
+.solution-page .challenge-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.solution-page .challenge-heading h2 {
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--solution-burgundy);
+    margin-bottom: 16px;
+}
+
+.solution-page .challenge-heading p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 18px;
+}
+
+.solution-page .challenge-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+
+/* Challenge Cards */
+.solution-page .challenge-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 280px;
+    padding: 32px;
+    background-color: var(--solution-blue-light);
+    border: 2px solid transparent;
+    border-radius: 12px;
+    transition: background-color 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.solution-page .challenge-card.active {
+    border-color: var(--solution-burgundy);
+    background-color: var(--solution-blue-medium);
+}
+
+.solution-page .card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.solution-page .challenge-icon {
+    display: block;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.solution-page .card-number {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--solution-dark);
+}
+
+.solution-page .challenge-card h3 {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.solution-page .challenge-card p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.solution-page .explore-btn {
+    margin-top: auto;
+    align-self: flex-start;
+    padding: 10px 20px;
+    min-height: 44px;
+    background-color: var(--solution-burgundy);
+    border: 1.5px solid var(--solution-burgundy);
+    border-radius: 6px;
+    color: var(--solution-cream);
+    font-size: 17px;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.25s ease,
+                color 0.25s ease;
+}
+
+.solution-page .explore-btn:hover {
+    background-color: transparent;
+    color: var(--solution-burgundy);
+}
+
+
+/* Section 3: Recommended Solutions */
+.solution-page .solutions-section {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 60px 6% 100px;
+    scroll-margin-top: 100px;
+}
+
+.solution-page .solutions-heading {
+    border-top: 1px solid var(--solution-blue-grey);
+    padding-top: 48px;
+    margin-bottom: 40px;
+}
+
+.solution-page .solutions-label {
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--solution-burgundy);
+    margin-bottom: 12px;
+}
+
+.solution-page .solutions-heading h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--solution-burgundy);
+    margin-bottom: 16px;
+}
+
+.solution-page #solution-description {
+    max-width: 800px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.solution-page .recommended-actions h3 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.solution-page .accordion-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+/* Accordion */
+.solution-page .accordion-item {
+    border: 1px solid var(--solution-blue-grey);
+    border-radius: 10px;
+    background-color: var(--solution-blue-lighter);
+    overflow: hidden;
+}
+
+.solution-page .accordion-item.active {
+    border-color: var(--solution-burgundy);
+}
+
+.solution-page .accordion-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    padding: 24px;
+    border: none;
+    background: transparent;
+    color: var(--solution-dark);
+    text-align: left;
+    transition: background-color 0.25s ease;
+}
+
+.solution-page .accordion-header:hover {
+    background-color: var(--solution-blue-light);
+}
+
+.solution-page .accordion-header:focus-visible {
+    outline-offset: -4px;
+}
+
+.solution-page .accordion-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.solution-page .accordion-title {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.solution-page .action-number {
+    color: var(--solution-red);
+    font-weight: 600;
+}
+
+.solution-page .accordion-subtitle {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.solution-page .accordion-arrow {
+    display: block;
+    flex-shrink: 0;
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.25s ease;
+}
+
+.solution-page .accordion-item.active .accordion-arrow {
+    transform: rotate(225deg);
+}
+
+.solution-page .accordion-content {
+    padding: 24px;
+    border-top: 1px solid var(--solution-blue-medium);
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.solution-page .accordion-content p + p {
+    margin-top: 12px;
+}
+
+.solution-page .accordion-content ul {
+    padding-left: 24px;
+    margin: 12px 0;
+}
+
+.solution-page .accordion-content li {
+    margin-bottom: 8px;
+}
+
+.solution-page .accordion-content a {
+    color: var(--solution-burgundy);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    overflow-wrap: anywhere;
+}
+
+.solution-page .accordion-content a:hover {
+    color: var(--solution-red);
+}
+
+
+/* Resource Links */
+.solution-page .resource-links {
+    margin-top: 24px;
+}
+
+.solution-page .resource-links h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--solution-burgundy);
+    margin: 0 0 12px;
+}
+
+.solution-page .resource-item {
+    margin-bottom: 16px;
+}
+
+.solution-page .resource-item:last-child {
+    margin-bottom: 0;
+}
+
+.solution-page .resource-links a {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    min-height: 44px;
+    padding: 4px 0;
+    font-weight: 500;
+}
+
+.solution-page .resource-item .resource-description {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--solution-dark);
+    margin-top: 4px;
+}
+
+
+/* Back to Challenges */
+.solution-page .back-to-challenges {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-top: 32px;
+    color: var(--solution-burgundy);
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.solution-page .back-to-challenges:hover {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+
+/* Tablet Layout */
+@media (max-width: 1024px) {
+    .solution-page .solution-hero {
+        padding: 80px 5% 60px;
+    }
+
+    .solution-page .challenge-section,
+    .solution-page .solutions-section {
+        padding: 50px 5% 70px;
+    }
+
+    .solution-page .challenge-card {
+        padding: 26px;
+    }
+
+    .solution-page .challenge-card h3 {
+        font-size: 24px;
+    }
+}
+
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+    .solution-page .solution-hero {
+        padding: 60px 5% 40px;
+    }
+
+    .solution-page .hero-description {
+        font-size: 17px;
+    }
+
+    .solution-page .challenge-section,
+    .solution-page .solutions-section {
+        padding: 40px 5% 60px;
+    }
+
+    .solution-page .challenge-heading {
+        margin-bottom: 28px;
+    }
+
+    .solution-page .challenge-heading p {
+        font-size: 16px;
+        text-align: left;
+    }
+
+    .solution-page .challenge-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .solution-page .challenge-card {
+        min-height: 240px;
+        padding: 24px;
+    }
+
+    .solution-page .challenge-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .solution-page .challenge-card p {
+        font-size: 16px;
+    }
+
+    .solution-page .accordion-header {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .solution-page .accordion-title {
+        font-size: 18px;
+    }
+
+    .solution-page .accordion-subtitle {
+        font-size: 16px;
+    }
+
+    .solution-page .accordion-content {
+        padding: 20px;
+        font-size: 16px;
+    }
+}
+
+
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .solution-page *,
+    .solution-page *::before,
+    .solution-page *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .solution-page .hero-btn:hover {
+        transform: none;
+    }
+}

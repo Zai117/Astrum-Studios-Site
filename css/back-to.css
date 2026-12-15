@@ -1,0 +1,44 @@
+/*Back to Top Button Styling*/
+
+:root {
+    --muted-blue: #91A1AE;
+    --dark-blue: #2C363F;
+    --burgundy: #62272D;
+    --red: #BB1100;
+    --cream: #F1EBD9;
+    --light-blue: #DCE0E9;
+}
+
+.back-to {
+    position: fixed; /*So the button stays in place and appears only when scrolling*/
+    bottom: 40px; /*How low the button should be*/
+    right: 40px; /*Space of the button from the screen side*/
+    text-decoration: none; /*Removes underline*/
+    color: var(--dark-blue);
+    background-color: var(--light-blue);
+    font-size: 16px;
+    padding: 18px; /*padding of button*/
+    visibility: hidden; /*Hides the button from view*/
+    border-radius: 40px;
+    opacity: 0; /*staring from 0 opacity to 1 in the visible part gives a fade-in effect instead of just appearing*/
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in;
+    transition-delay: 0s;
+    border: 1px solid var(--dark-blue);
+    font-family: 'Outfit', sans-serif;
+    z-index: 1000;
+
+}
+
+.back-to.visible { /*turns on the visibility of the button*/
+    visibility: visible;
+    opacity: 1;
+}
+
+
+.back-to:hover { /*hovering affect of button*/
+    background-color: var(--burgundy);
+    color: var(--cream);
+    text-decoration: none;
+    transform:rotate(7deg); /*Tilts the button*/
+}

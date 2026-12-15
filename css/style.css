@@ -1,0 +1,686 @@
+
+:root {
+    --muted-blue: #91A1AE;
+    --dark-blue: #2C363F;
+    --burgundy: #62272D;
+    --red: #BB1100;
+    --cream: #F1EBD9;
+    --light-blue: #DCE0E9;
+}
+
+/* Hero banner */
+.hero {
+    display: flex; /*turns the banner into a flex container*/
+    position: relative; /*helps position the banner relative to its parent and comes in handy to help fix the hero imaget o be pinned there rather than the whole page*/
+    align-items: center; /*centers content inside the flex container*/
+    margin: 10px; /*Outer space of banner*/
+    min-height: clamp(300px, 50vh, 360px); /*Minimum height of banner, creates a flexible banner that can adjust for any screen.*/
+    padding: clamp(24px, 6vw, 80px); /*Inner padding for the banner for the text and creates a flexible padding fit for any screen type*/
+    box-sizing: border-box; /*Creates a box for the banner that helps adjust the height and padding*/
+    overflow: hidden; /*Helps make sure that the image doesn't overflow the banner by hiding some parts*/
+    background-color: var(--dark-blue); /*Background color behind the image in case image is not visible*/
+    border-radius: 30px; /*Round corners for the banner*/
+}
+
+/*the image in the banner*/
+.hero-image {
+    position: absolute; /*helps the image stay within the banner and also turns into a layer where text can be on top.*/
+    inset: 0; /*helps the image stretch to fill the whole banner, leaving no gaps by pinning it to all four sides of the banner.*/
+    width: 100%; 
+    height: 100%;
+    object-fit: cover; /*fills the banner without the image distorting*/
+    object-position: center; /*Centers the image within the banner so even on different screens, the image is still centered at the center.*/
+}
+
+.hero::before { /*overlay on image*/
+    position: absolute; /*the overlay will be below the text rather than pushing it away.*/
+    inset: 0; /*similarly to the image, this helps let the overlay stretch to to the edges of the banner image.*/
+    z-index: 1; /*sets the overlay on top of image*/
+    background: linear-gradient(70deg, rgb(0 0 0/ 75%), rgb(0 0 0/ 30%)); /*creates a gradient tint on image and sets the left side darker so text is visible and the left side lighter so image is more clear.*/
+    content: "";
+}
+
+.banner-headings { /*text on the banner*/
+    position: relative; /*helps keep the text above the overlay*/
+    z-index: 2; /*in the overlay, the layer was 1, here it's set as 2 so the text isn't affected by the gradient.*/
+    max-width: 45rem; /*A limit to how much the text should span*/
+    width: 100%; /*lets the text take the entire container*/
+    font-family: 'Outfit', sans-serif;    
+    color: #ffffff; /*text color is white to make it more visible*/
+
+}
+
+.banner-title { /*main title*/
+    margin: 0 0 18px;
+    font-size: 2.6rem;
+    line-height: 1.2;
+}
+
+.banner-subtitle { /*sub title*/
+    max-width: 470px;
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.banner-credit
+    { /*credit for the image*/
+        font-size: 1rem;
+        font-weight: 400;
+        line-height: 2;
+    }
+
+/*Category Section*/
+
+.category {
+    padding: 40px 0;
+    display: flex; /*helps adjust the position of content by using 'justify-content' and 'align-items'*/
+    align-items: center;
+    justify-content: center; /*centers all content to center*/
+    background-color: var(--muted-blue);
+}
+
+.category .cate-links a {
+    color: var(--dark-blue);
+    text-decoration: none; /*removes underline*/
+    transition: background-color 0.3s ease; /*transition for when hovering on links*/
+    padding: 12px; /*adds padding within each link*/
+    font-family: 'Outfit', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+.category .cate-links a:hover { /*hover effect on links*/
+    color: var(--burgundy);
+    text-decoration: underline;
+    background-color: var(--light-blue); /*when hovering, a light blue background appears*/
+    cursor: pointer;
+}
+
+.category .cate-links svg { /*Styling the circles in header*/
+    width: 15px;
+    height: 15px;
+    fill: var(--dark-blue);
+    vertical-align: middle; /*slightly moves the circle down so it can be more in the middle*/
+}
+
+/* Works section */
+.creative-work {
+    padding: 24px 15px; /*general space for the gallery section. 24px for top and bottom and 15px for left and right padding.*/
+    background-color: #fff;
+}
+
+/*Heading styling*/
+.feature-header {
+    display: flex; /*turns the container into a flexbox, helps position the star next to the header instead of under it.*/
+    align-items: center; /*centers the star with the header*/
+    gap: 12px; /*gap between the star and the header*/
+    margin: 28px 0 24px; /*space above and below the header*/
+    color: var(--dark-blue);
+}
+
+.feature-header h2 { /*font styling*/
+    font-family: "Outfit", sans-serif;
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    margin-left: 12px; /*space between the edge of section and header*/
+}
+
+/*Styling the star*/
+.feature-header svg { 
+    width: 35px;
+    height: 35px;
+    margin-top: 10px; /*moves the star slightly down so it can be positioned next to the header properly*/
+}
+
+.feature-header h2 {
+    padding-bottom: 10px; /*space between the header and the border*/
+    border-bottom: 3px solid var(--burgundy);
+}
+
+/*
+Source - https://stackoverflow.com/a/23695194
+Posted by web-tiki, modified by community. See post 'Timeline' for change history
+Retrieved 2026-12-13, License - CC BY-SA 4.0
+*/
+
+/*rotate transition*/
+.feature-header svg {
+    transition-duration: 0.7s; /*how long transition should last, its speed*/
+    transition-timing-function: ease-in-out; /*transition eases but when hovering off it eases out*/
+    transition-delay: 0s; /*when hovering, there should be no delay so transition takes place as soon as hovering*/
+}
+.feature-header svg:hover {
+  transform: rotate(360deg); /*helps rotate when hovering to a full 360 degrees*/
+}
+
+/*styling the grid gallery layout*/
+
+.grid-creative {
+    column-width: 340px; /*default width of each column for every screen size. Column adjust automatically.*/
+    column-gap: 24px; /*space between each column*/
+}
+
+.grid-creative img,
+.post {
+    display: block;
+    width: 100%; /*allows each image to take up the full width of its column*/
+    max-width: 360px;
+    margin: 0 auto 12px; 
+    break-inside: avoid; /*not to split content across the columns*/
+}
+
+.grid-creative img { /*styling the images*/
+    height: auto; 
+    border: 1px solid var(--burgundy);
+    border-radius: 20px;
+}
+
+.post img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    border: 1px solid var(--burgundy);
+    border-radius: 20px;
+}
+
+.grid-content {
+    padding: 12px 4px 0;
+}
+
+.grid-content h3 { /*header styling for the postcontent*/
+    margin: 0 0 10px; /*adds space below the text*/
+    color: var(--dark-blue);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.user {
+    display: flex; /*places the username beside the profile image*/
+    align-items: center; /*aligns the username with the profile pic*/
+    gap: 10px; /*gao between profile pic and username*/
+}
+
+.user img { /*profile image styling*/
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /*turns the square image into a circle*/
+    object-fit: cover; /*image fills the circle and doesn't overflow*/
+    border: 0; /*removes the circle border*/
+    margin: 0;
+}
+
+.user p { /*username styling*/
+    margin: 0;
+    color: var(--dark-blue);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.post { /*transition applies to the whole post= image + user content*/
+    transition: transform 0.2s ease;
+}
+
+.post:hover {
+    transform: translateY(-10px);
+}
+
+.grid-content { /*font styling*/
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.95rem;
+}
+
+
+/*Back to Top Button Styling*/
+
+.back-to {
+    position: fixed; /*So the button stays in place and appears only when scrolling*/
+    bottom: 40px; /*How low the button should be*/
+    right: 40px; /*Space of the button from the screen side*/
+    text-decoration: none; /*Removes underline*/
+    color: var(--dark-blue);
+    background-color: var(--light-blue);
+    font-size: 16px;
+    padding: 18px; /*padding of button*/
+    visibility: hidden; /*Hides the button from view*/
+    border-radius: 40px;
+    opacity: 0; /*staring from 0 opacity to 1 in the visible part gives a fade-in effect instead of just appearing*/
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in;
+    transition-delay: 0s;
+    border: 1px solid var(--dark-blue);
+    font-family: 'Outfit', sans-serif;
+
+}
+
+.back-to.visible { /*turns on the visibility of the button*/
+    visibility: visible;
+    opacity: 1;
+}
+
+
+.back-to:hover { /*hovering affect of button*/
+    background-color: var(--burgundy);
+    color: var(--cream);
+    text-decoration: none;
+    transform:rotate(7deg); /*Tilts the button*/
+}
+
+
+/*Sign Up Form Styling*/
+
+body {
+    background: var(--light-blue);
+}
+
+
+.profile-page .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-box {
+    margin-top: 80px;
+    margin-bottom: 90px;
+    width: 90%; /*width of the card*/
+    max-width: 430px; /*max width of card in pixels*/
+    background: white; 
+    padding: 40px 50px 60px; /*spacing of the inside of card*/
+    border: 2px solid var(--burgundy);
+    border-radius: 24px;
+}
+
+.form-box h3 { /*Heading Styling*/
+    font-family: 'Outfit', sans-serif;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: var(--burgundy);
+    position: relative;
+    text-align: center;
+}
+
+.form-info {
+    display: block; /*each label take its one block line*/
+    padding: 24px; /*spacing inside of the block line*/
+}
+
+.form-info span {
+    font-family: 'Outfit', sans-serif;
+    font-size: 15px;
+}
+
+.sign-form label { 
+    display: block; /*each label take its one block line*/
+    padding: 12px 0; /*spacing label from the input block*/
+    color: var(--dark-blue);
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+/*This is selecting all four things such as, text input, email input, and the textarea for styling*/
+input[type="text"], 
+input[type="email"],
+input[type="password"] {
+    display: block;
+    margin: 6px 0;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--burgundy);
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+.sign-form input,
+.sign-form textarea::placeholder {
+    letter-spacing: 0.5px;
+    font-family: 'Outfit', sans-serif;
+}
+
+.sign-form input:focus{
+    outline: 3px solid var(--muted-blue);
+}
+
+.sign-form select:focus{
+    outline: 3px solid var(--muted-blue);
+}
+
+.sign-form textarea:focus{
+    outline: 3px solid var(--muted-blue);
+}
+
+/*Error red border*/
+
+.sign-form input.input-error {
+    border: 2px solid var(--red);
+}
+
+/*Form Button Styling*/
+
+.btn-field {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-field button {
+    flex-basis: 48%; /*stretches the buttons together to the center*/
+    color: white;
+    font-family: 'Outfit', 'sans-serif';
+    background-color: var(--dark-blue);
+    height: 44px; /*height of button*/
+    border-radius: 20px;
+    border: 1px solid var(--burgundy);
+    cursor:pointer;
+    transition: background 1s; /*fading effect on button*/
+}
+
+.input-group {
+    max-height: 300px; 
+    overflow: hidden; /*hides the content when passes max height*/
+    transition: max-height 0.5s ease; /*adds a transition time to when content disappear when mode switch*/
+}
+
+.btn-field button.disable {
+    background: var(--light-blue); /* the "inactive" look, change to match your design */
+    color: var(--dark-blue);
+}
+
+
+/*Screen Adjustments*/
+
+@media (max-width: 1024px) {
+
+    .banner-title {
+        font-size: 2.4rem;
+    }
+    
+    .category {
+        padding: 24px 12px; /*adjusting the all sides of space of the category bar.*/
+    }
+
+    .category .cate-links {
+        display: flex; /*adjusts the links to a flexbox*/
+        justify-content: center; /*centering the links of the bar*/
+        gap: 8px; /*space between circle and links*/
+    }
+
+    .category .cate-links svg {
+        height: 10px;
+        width: 10px;
+        margin-top: 12px; /*pushes circle to the middle between of the links*/
+
+    }
+
+    .category .cate-links a {
+        font-size: 16px;
+        padding: 6px; /*adjusting the padding of the links specifically*/
+    }
+}
+
+/*Phone Screen*/
+@media (max-width: 640px) {
+    .hero {
+        min-height: 320px; /*Minimum height of the hero image*/
+        padding: 40px 28px; /*40px top and 28px on left and right side to center the text in the hero image.*/
+    }
+
+    .banner-title {
+        font-size: 2.05rem;
+    }
+
+    .banner-subtitle {
+        font-size: 1.08rem;
+    }
+
+    .banner p {
+        font-size: 1.05rem;
+    }
+    .category {
+        padding: 16px 12px; /*padding of the category bar*/
+    }
+
+    .category .cate-links {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+    }
+
+    .category .cate-links a {
+        padding: 16px 12px;
+        font-size: 14px;
+    }
+
+    .category .cate-links svg {
+        margin-top: 21px;; 
+    }
+
+    .creative-work {
+        padding: 28px 18px;
+    }
+
+    .grid-creative .post{
+        margin-bottom: 48px; /*space between each post content*/
+    }
+}
+
+/*Sign Up Page Screen for tablets*/
+
+@media (max-width: 1024px) {
+    .profile-page .form-box {
+        max-width: 420px; /*makes width of form smaller to fit screen better*/
+        height: auto;
+        padding: 26px; /*padding of content inside form*/
+        margin: 55px; /*Margin from all sides to center form*/
+    }
+
+    .profile-page .form-info {
+        padding: 20px; /*Padding of content inside form*/
+        padding-top: 8px; /*shorten the space between header and form content*/
+    }
+    .profile-page .form-box h3 {
+        margin-bottom: 12px; /*space between header and content in form.*/
+    }
+}
+
+@media (max-width: 640px) {
+    .profile-page .form-box {
+        max-width: 300px; /*makes width of form smaller to fit screen better*/
+        height: auto;
+        padding: 24px; /*makes the form smaller, by shortening the space in form*/
+        margin: 48px; /*outside space of form.*/
+    }
+}
+
+/*Screen Adjustments for navigation bar and footer*/
+
+/*Responsive navigation bar*/
+@media (max-width: 1024px) {
+
+    .navbar {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 0;
+        width: 100%;
+        height: auto;
+        min-height: 70px;
+        padding: 10px 5%;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-links, .nav-buttons {
+        display: none;
+        grid-column: 1 / -1;
+        width: 100%;
+        margin: 0;
+        position: static;
+        transform: none;
+    }
+
+    .nav-links {
+        grid-row: 2;
+    }
+
+    .nav-buttons {
+        grid-row: 3;
+    }
+
+    .navbar.menu-open .nav-links,
+    .navbar.menu-open .nav-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        padding: 15px 0;
+    }
+
+    .navbar .logo {
+        order: 1;
+        position: static;
+        width: auto;
+        margin: 0;
+        padding: 0;
+        transform: none;
+
+        grid-column: 1;
+        grid-row: 1;
+        justify-self: start;
+    }
+
+    .menu-toggle {
+        order: 2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: static;
+        width: 44px;
+        height: 44px;
+        margin: 0;
+        padding: 0;
+
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+        font-size: 30px;
+        line-height: 1;
+        transform: none;
+    }
+
+}
+
+/*Tablet Responsive Design*/
+
+@media (max-width: 1200px) {
+
+
+    /*footer*/
+    .footer-content {
+        gap: 30px;
+        grid-template-columns: 1.5fr 1fr 1fr;
+    }
+
+    .footer-logo {
+        width: 150px;
+    }
+
+    .footer-tagline {
+        font-size: 18px;
+    }
+
+    .footer-description {
+        font-size: 16px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+    .footer-links h3 {
+        font-size: 24px;
+    }
+
+    .footer-links a {
+        font-size: 18px;
+    }
+
+    .footer-bottom {
+        font-size: 14px;
+    }
+
+}
+
+
+/*Mobile Responsive Design*/
+
+@media (max-width: 450px) {
+
+
+    /*footer*/
+    .footer {
+        padding: 30px 6% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 15px;
+        padding-bottom: 25px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
+
+    .footer-logo {
+        width: 100px;
+        margin: 0 auto 15px;
+    }
+
+    .footer-tagline {
+        font-size: 18px;
+    }
+
+    .footer-description {
+        font-size: 15px;
+        margin: 0 auto;
+    }
+
+    .footer-links {
+        gap: 12px;
+    }
+
+    .footer-links h3 {
+        font-size: 20px;
+        margin-bottom: 5px;
+    }
+
+    .footer-links a {
+        font-size: 16px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        font-size: 12px;
+        gap: 8px;
+        padding-top: 15px;
+    }
+
+    .footer-bottom p:last-child {
+        text-align: center;
+    }
+
+}

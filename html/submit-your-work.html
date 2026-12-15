@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Image icon on tab-->
+    <link rel="icon" type="image/png" href="../images/logo2 copy.png">
+    <title>Submit Your Work | Astrum Studios</title>
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <!--Linking CSS File-->
+    <link rel="stylesheet" href="../css/submit-your-work.css">
+    <link rel="stylesheet" href="../css/back-to.css">
+    <link rel="stylesheet" href="../css/navbar-footer.css">
+</head>
+<body>
+
+
+<!--Navbar-->
+    <header class="header">
+
+        <nav class="navbar">
+            <button class="menu-toggle" aria-label="Toggle navigation menu"aria-expanded="false">
+                ☰
+            </button>
+            <a href="../html/index.html" aria-label="Astrum Studios Logo" class="logo">
+                <img src="../images/logo2%20copy.png" alt="Astrum Studios Logo">
+            </a>
+            <div class="nav-links"> <!--left side of navbar-->
+                <a href="../html/index.html">Home</a>
+                 <a href="../html/about.html">About Us</a>
+                <a href="../html/ai-copyright.html">AI &amp; Copyright</a>
+                <a href="../html/resources.html">Resources</a>
+                <a href="../html/solution.html">Protect Your Work</a>
+                <a href="index.html#contact">Contact Us</a>
+            </div>
+            <div class="nav-buttons"> <!--right side of navbar-->
+                <a href="../html/submit-your-work.html" class="nav-button">Submit Your Work</a>
+                <a href="../html/profile.html" class="nav-button">Sign Up</a>
+                <!--profile icon-->
+                <a href="../html/profile.html" class="profile-icon" aria-label="Profile">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <circle cx="12" cy="12" r="12"/>
+                        <circle cx="12" cy="8" r="4" fill="#FFFFFF"/>
+                        <path d="M5 20 Q5 12 12 12 Q19 12 19 20" fill="#FFFFFF"/>
+                    </svg>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero -->
+        <section class="submit-hero">
+
+            <div class="submit-hero-content">
+                <div class="submit-hero-text">
+
+                    <div class="hero-heading">
+                        <span>✦ OPEN CALL FOR CREATORS</span>
+                        <span class="hero-line" aria-hidden="true"></span>
+                    </div>
+
+                    <h1 class="submit-hero-title">
+                        <span>YOUR ART.</span>
+                        <span>YOUR VOICE.</span>
+                        <span>YOUR SPACE.</span>
+                    </h1>
+
+                    <p class="submit-hero-description">
+                        Share your original work with a community that values human creativity.
+                    </p>
+
+                    <a href="#submission-form" class="hero-cta">
+                        SUBMIT YOUR WORK ↓
+                    </a>
+
+                </div>
+
+                <div class="submit-hero-visual">
+                    <img src="../images/graphics-site/submit-star.png" alt="Heading decoration" class="submit-star">
+                </div>
+
+            </div>
+        </section>
+
+        <div class="hero-banner">
+            <span>HUMAN-MADE</span>
+            <span aria-hidden="true">✦</span>
+            <span>ORIGINAL</span>
+            <span aria-hidden="true">✦</span>
+            <span>AUTHENTIC</span>
+        </div>
+
+        <!-- Submission Guidelines -->
+
+        <section class="submission-guidelines">
+
+            <div class="guidelines-container">
+
+                <div class="guidelines-heading">
+                    <span>✦ OUR COMMUNITY</span>
+                    <span class="guidelines-line" aria-hidden="true"></span>
+                </div>
+
+                <div class="guidelines-content">
+
+                    <div class="guidelines-intro">
+                        <h2>Before<br>You Begin.</h2>
+                        <p>
+                            Three principles that keep our creative community authentic.
+                        </p>
+                    </div>
+
+                    <div class="guideline-item">
+                        <span class="guideline-number">01</span>
+                        <h3>Originality</h3>
+                        <p>ONLY human-made artwork, NO AI-generated content.</p>
+                    </div>
+                    
+                    <div class="guideline-item">
+                        <span class="guideline-number">02</span>
+                        <h3>Ownership</h3>
+                        <p>Only share work you own or have permission to share.</p>
+                    </div>
+
+                    <div>
+                        <div class="guideline-item">
+                        <span class="guideline-number">03</span>
+                        <h3>Community</h3>
+                        <p> Respect the creative rights of fellow artists.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Submission Form -->
+
+        <section class="submission-section" id="submission-form">
+
+        <form class="submission-form">
+
+        <!-- 01 The Creator -->
+
+        <div class="form-section">
+
+            <div class="form-heading">
+                <span class="form-number">01</span>
+                <span class="form-label">THE CREATOR</span>
+                <span class="form-line" aria-hidden="true"></span>
+            </div>
+            <h2>Tell us about yourself.</h2>
+            <div class="form-row">
+
+                <div class="form-field">
+                    <label for="creator-name">Creator Name *</label>
+                    <input type="text" id="creator-name" name="creator-name" placeholder="Your name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="creator-email">Email Address *</label>
+                    <input type="email" id="creator-email" name="creator-email" placeholder="Your email" required>
+                </div>
+
+            </div>
+            <div class="form-field">
+                <label for="portfolio">Portfolio / Social Media Link</label>
+                <input type="url" id="portfolio" name="portfolio" placeholder="https://">
+            </div>
+
+        </div>
+
+
+        <!-- 02 The Artwork -->
+
+        <div class="form-section">
+
+            <div class="form-heading">
+                <span class="form-number">02</span>
+                <span class="form-label">THE ARTWORK</span>
+                <span class="form-line" aria-hidden="true"></span>
+            </div>
+
+            <h2>Introduce your artwork.</h2>
+            <div class="form-field">
+                <label for="artwork-title">Artwork Title *</label>
+                <input type="text" id="artwork-title" name="artwork-title" placeholder="Title of your artwork" required>
+            </div>
+
+            <div class="form-field">
+                <label for="creative-field">Creative Field *</label>
+                <select id="creative-field"
+                        name="creative-field" required>
+                    <option value="" disabled selected>Select a creative field</option>
+                    <option value="photography">Photography</option>
+                    <option value="illustration">Illustration</option>
+                    <option value="design">Graphic Design</option>
+                    <option value="fine-art">Fine Art</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-field">
+                <label for="artwork-story"> The Story Behind Your Work</label>
+                <textarea id="artwork-story" name="artwork-story" placeholder="What inspired you to create this artwork?"></textarea>
+            </div>
+        </div>
+
+    <!-- 03 The Exhibition -->
+
+     <div class="form-section">
+
+        <div class="form-heading">
+            <span class="form-number">03</span>
+            <span class="form-label">THE EXHIBITION</span>
+            <span class="form-line" aria-hidden="true"></span>
+        </div>
+
+        <h2>Make it visible.</h2>
+
+        <div class="upload-area" id="upload-area">
+
+            <div class="upload-placeholder" id="upload-placeholder">
+
+                <span class="upload-star" aria-hidden="true">✦</span>
+                <h3>YOUR ART BELONGS HERE.</h3>
+                <p>Drag & drop your artwork here</p >
+                <label for="artwork-file" class="upload-button"> Browse Files ↗</label>
+                <input type="file" id="artwork-file" name="artwork-file" accept="image/jpeg,image/png" aria-label="Upload artwork"
+                       required>
+                 <p class="upload-format"> JPG / PNG · Max 10 MB</p >
+
+            </div>
+
+            <div class="upload-preview" id="upload-preview" hidden>
+
+                <img id="preview-image" alt="Selected artwork preview">
+                <p id="file-name"></p >
+                <button type="button" id="remove-image">Remove Image × </button>
+
+            </div>
+
+            </div>
+
+                <p id="upload-error" role="alert"></p >
+
+        </div>
+
+
+    <!-- 04 The Promise -->
+
+    <div class="form-section promise-section">
+
+        <div class="form-heading">
+            <span class="form-number">04</span>
+            <span class="form-label">THE PROMISE</span>
+            <span class="form-line" aria-hidden="true"></span>
+        </div>
+
+        <h2>A promise of originality.</h2>
+
+        <p class="promise-description"> 
+            Help us protect human creativity by confirming the following statements.
+        </p >
+
+        <div class="promise-box">
+
+            <label class="promise-item">
+                <input type="checkbox" name="human-made" required>
+                <span>I confirm that this artwork is human-made.</span>
+            </label>
+            <label class="promise-item">
+                <input type="checkbox" name="ownership" required>
+                <span>I have the rights to share this artwork.</span>
+             </label>
+             <label class="promise-item">
+                <input type="checkbox" name="community" required>
+                <span>I agree to respect our community guidelines.</span>
+            </label>
+
+        </div>
+
+        </div>
+
+
+        <!-- Submit Button -->
+        <div class="submit-action">
+
+        <button type="submit" class="submit-button">SUBMIT MY ARTWORK
+            <span aria-hidden="true">↗</span>
+        </button>
+
+        <p id="submission-message" role="status"></p >
+
+    </div>
+
+        </form>
+    </section>
+
+
+        <!-- Brand Tagline -->
+        <section class="brand-tagline">
+
+            <div class="tagline-content">
+                <span class="tagline-star" aria-hidden="true">✦</span>
+                <p>Every creator deserves to shine.</p >
+                <span class="tagline-star" aria-hidden="true">✦</span>
+            </div>
+
+        </section>
+
+
+    <!--Back to Top Button-->
+
+        <section class="btt-btn">
+            <a href="#home" class="back-to">Back to top</a> 
+        </section>
+
+    </main>
+
+<!--Footer-->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand"> <!--Left side content filled with brand information-->
+                <a href="../html/index.html">
+                    <img src="../images/logo2%20copy.png" alt="Astrum Studios" class="footer-logo">
+                </a>
+                <p class="footer-tagline">Every creator deserves to shine.</p>
+                <p class="footer-description">
+                    A space for human creativity, original ideas,
+                    and meaningful connections.
+                </p>
+            </div>
+
+            <!--All important links on footer-->
+
+            <div class="footer-links"> 
+                <h3>Explore</h3>
+                <a href="../html/index.html">Home</a >
+                <a href="../html/creator-voices.html">Creator Voices</a>
+                <a href="index.html#creative-works">Explore Artworks</a >
+            </div>
+
+            <div class="footer-links">
+                <h3>Support</h3>
+                <a href="../html/ai-copyright.html">AI &amp; Copyright</a>
+                <a href="../html/solution.html">Find Your Solution</a>
+                <a href="../html/resources.html">Resources</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Astrum Studios.</p >
+            <p>✦ Made by humans, for humans.</p >
+        </div>
+    </footer>
+
+<!--Linking CSS File-->
+
+    <script src="../js/submit.js"></script>
+
+    <!--Back To Top Button-->
+
+    <script src="../js/script.js"></script>
+
+    
+</body>
+</html>

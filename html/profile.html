@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Image icon on tab-->
+    <link rel="icon" type="image/png" href="../images/logo2 copy.png">
+    <title>Astrum Studios - Sign Up</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!--Link to add icons and fonts easily so no need to download full SVG-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!--Linking CSS File-->
+    <link rel="stylesheet" href="../css/navbar-footer.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/back-to.css">
+</head>
+<body class="profile-page">
+
+<section class="container">
+
+    <div class="form-box">
+        <h3 id="formTitle">Sign Up</h3>
+
+        <form id="form" class="sign-form" novalidate>
+            <div class="form-info">
+
+            <!--This is the content that collapses in Sign In Mode-->
+
+            <div id="nameField" class="input-group">
+            <!--Space for users to enter their name-->
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your Name"> <!--type:text is to help for user to enter anything text related-->
+                <span style="color: red; display: inline;" id="name_error"></span> <!--Helps give error message-->
+            
+                <!--Space for users to enter their username-->
+                <label for="uname">Username:</label>
+                <input type="text" id="uname" name="uname" placeholder="Enter Username"> <!--type:text is to help for user to enter anything text related-->
+                <span style="color: red; display: inline;" id="uname_error"></span> <!--Helps give error message-->
+            </div>
+            
+            <!--Space for users to enter their email-->
+                <label for="Email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email address"> <!--using type:email helps the browser give a pop up that says 'error, missing @'-->
+                <span style="color: red; display: inline;" id="email_error"></span> <!--Helps give error message-->            
+            
+                <!--Space for users to enter a password-->
+                 <label for="psw">Password:</label>
+                    <input type="password" placeholder="Password" id="password" required>
+                <span style="color: red; display: inline;" id="password_error"></span>
+            </div>
+            
+            <div class="btn-field">
+                <button type="submit" id="signupBtn" aria-label="Sign Up Button">Sign Up</button>
+                <button type="button" class="disable" id="signinBtn" aria-label="Sign In Button">Sign In</button>
+            </div>
+        </form>
+    </div>
+
+</section>
+
+    <!--Back to Top Button-->
+
+    <section class="btt-btn">
+        <a href="#home" class="back-to" aria-label="Back to top button">Back to top</a> 
+    </section>
+
+<!--Footer-->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand"> <!--Left side content filled with brand information-->
+                <a href="../html/index.html">
+                    <img src="../images/logo2%20copy.png" alt="Astrum Studios" class="footer-logo">
+                </a>
+                <p class="footer-tagline">Every creator deserves to shine.</p>
+                <p class="footer-description">
+                    A space for human creativity, original ideas,
+                    and meaningful connections.
+                </p>
+            </div>
+
+            <!--All important links on footer-->
+
+            <div class="footer-links"> 
+                <h3>Explore</h3>
+                <a href="../html/index.html">Home</a >
+                <a href="../html/creator-voices.html">Creator Voices</a>
+                <a href="index.html#creative-works">Explore Artworks</a >
+            </div>
+
+            <div class="footer-links">
+                <h3>Support</h3>
+                <a href="../html/ai-copyright.html">AI &amp; Copyright</a>
+                <a href="../html/solution.html">Find Your Solution</a>
+                <a href="../html/resources.html">Resources</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Astrum Studios.</p >
+            <p>✦ Made by humans, for humans.</p >
+        </div>
+    </footer>
+    
+<!--Linking JavaScript File-->
+    <script src="../js/script.js"></script>
+
+</body>
